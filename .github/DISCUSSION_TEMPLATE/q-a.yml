@@ -1,0 +1,45 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask your question. Other people and I answer, and the best answer gets a mark.
+        Türkçe yazabilirsiniz.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app? / Hangi uygulama?
+      options:
+        - "Learn Rust"
+        - "Learn Greek & Cypriot Greek"
+        - "Learn Math"
+        - "Learn Montessori"
+        - "Masal's Castle"
+        - "Learn Philosophy"
+        - "Learn Sewing"
+        - "Learn Carpentry"
+        - "Learn AI Engineering"
+        - "Learn Japanese"
+        - "Sun and Moon Clock"
+        - "A family planner"
+        - "famarch.com (the list of apps)"
+        - "Not about one app / Tek bir uygulamayla ilgili değil"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question / Sorunuz
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What did you try? / Neyi denediniz?
+      description: Optional. / İsteğe bağlı.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / Gizlilik
+      options:
+        - label: "My post has no personal data of a child: no name, photo, school or address. / Gönderimde bir çocuğun kişisel verisi yok."
+          required: true

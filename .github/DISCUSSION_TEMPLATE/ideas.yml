@@ -1,0 +1,46 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your idea! First, search the board. If somebody asked for the same thing, upvote that idea and add a comment.
+        Türkçe yazabilirsiniz.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app? / Hangi uygulama?
+      options:
+        - "A new app / Yeni bir uygulama"
+        - "Learn Rust"
+        - "Learn Greek & Cypriot Greek"
+        - "Learn Math"
+        - "Learn Montessori"
+        - "Masal's Castle"
+        - "Learn Philosophy"
+        - "Learn Sewing"
+        - "Learn Carpentry"
+        - "Learn AI Engineering"
+        - "Learn Japanese"
+        - "Sun and Moon Clock"
+        - "A family planner"
+        - "famarch.com (the list of apps)"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Fikriniz
+      description: What should the app do? / Uygulama ne yapmalı?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How does it help you? / Size nasıl yardımcı olur?
+      description: "Optional. For example: \"My 5-year-old wants to learn the letters.\" / İsteğe bağlı."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / Gizlilik
+      options:
+        - label: "My post has no personal data of a child: no name, photo, school or address. / Gönderimde bir çocuğun kişisel verisi yok."
+          required: true

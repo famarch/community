@@ -1,0 +1,56 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! The apps are made with the help of AI models, so they can have mistakes. Every report helps me make them better.
+        For a security problem, do not post here: write to saltinci@protonmail.com.
+        Türkçe yazabilirsiniz.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app? / Hangi uygulama?
+      options:
+        - "Learn Rust"
+        - "Learn Greek & Cypriot Greek"
+        - "Learn Math"
+        - "Learn Montessori"
+        - "Masal's Castle"
+        - "Learn Philosophy"
+        - "Learn Sewing"
+        - "Learn Carpentry"
+        - "Learn AI Engineering"
+        - "Learn Japanese"
+        - "Sun and Moon Clock"
+        - "A family planner"
+        - "famarch.com (the list of apps)"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Page, lesson or screen / Sayfa, ders ya da ekran
+      description: "For example: \"Lesson 3.2\" or \"the weekly check-in\". / Örneğin: \"Ders 3.2\"."
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong? / Ne yanlış?
+      description: What did you do, and what happened? / Ne yaptınız ve ne oldu?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? / Ne bekliyordunuz?
+      description: Optional. / İsteğe bağlı.
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser / Cihaz ve tarayıcı
+      description: "Optional. For example: \"iPad, Safari\". / İsteğe bağlı."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / Gizlilik
+      options:
+        - label: "My post has no personal data of a child: no name, photo, school or address. / Gönderimde bir çocuğun kişisel verisi yok."
+          required: true
